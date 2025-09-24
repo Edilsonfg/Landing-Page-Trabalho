@@ -1,0 +1,88 @@
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Serviços e Contato</title>
+<link rel="stylesheet" href="Csservicos.css">
+</head>
+<body>
+
+<div class="container services">
+    <h2>Serviços</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Tipo de Serviço</th>
+                <th>Descrição</th>
+                <th>Preço</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>HomePage Estática</td>
+                <td>Página simples em HTML e CSS</td>
+                <td>R$ 200</td>
+            </tr>
+            <tr>
+                <td>Página Dinâmica</td>
+                <td>Página interativa com algum script ou backend simples</td>
+                <td>R$ 500</td>
+            </tr>
+            <tr>
+                <td>Super Avançada</td>
+                <td>Página completa com funcionalidades avançadas</td>
+                <td>R$ 1000</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+<div class="container contact">
+    <h2>Contato</h2>
+    <form>
+        <label for="nome">Nome Completo:</label>
+        <input type="text" id="nome" placeholder="Digite seu nome completo">
+
+        <div class="form-group-inline">
+            <div>
+                <label for="telefone">Telefone:</label>
+                <input type="tel" id="telefone" placeholder="(XX) XXXXX-XXXX">
+            </div>
+            <div>
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" placeholder="exemplo@dominio.com">
+            </div>
+        </div>
+
+        <label for="tipoPessoa">Tipo de Pessoa:</label>
+        <select id="tipoPessoa">
+            <option value="">Selecione</option>
+            <option value="fisica">Física</option>
+            <option value="juridica">Jurídica</option>
+        </select>
+
+        <label for="horario">Melhor horário para contato:</label>
+        <select id="horario">
+            <option value="">Selecione</option>
+            <option value="manhã">Manhã</option>
+            <option value="tarde">Tarde</option>
+            <option value="noite">Noite</option>
+        </select>
+
+        <label for="servico">Serviço desejado:</label>
+        <select id="servico">
+            <option value="">Selecione</option>
+            <option value="estatica">HomePage Estática</option>
+            <option value="dinamica">Página Dinâmica</option>
+            <option value="avancada">Super Avançada</option>
+        </select>
+
+        <label for="descricao">Descrição do que deseja contratar:</label>
+        <textarea id="descricao" placeholder="Descreva brevemente o serviço que deseja"></textarea>
+
+        <button type="submit">Enviar</button>
+    </form>
+</div>
+
+</body>
+</html>
